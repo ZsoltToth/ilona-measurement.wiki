@@ -8,21 +8,28 @@ docker stop $(docker ps -aq)
 
 ### cURL
 __List all zones__
+
+<code>
 curl http://localhost:8080/listZones -i
+</code>
 
 ### Maven
-__ Increase version number in bundle __
+__Increase version number in bundle__
+
 <code>
 mvn versions:set -DnewVersion=<major>.<minor>.<build_or_issueId>-SNAPSHOT
 </code>
+
 ### Git
 
 __Reset to last commit__
+
 <code>
 git reset HEAD
 </code>
 
-__ Delete untracked files and directories __
+__Delete untracked files and directories__
+
 <code>
 git clean -fd
 </code>
